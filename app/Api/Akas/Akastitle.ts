@@ -18,6 +18,8 @@ interface Country {
   name: string;
 }
 
+console.log(1235);
+
 const FetchAkasTitle = async (id: string) => {
   const { data } = await axios.get(`https://api.imdbapi.dev/titles/${id}/akas`);
   return data as AkasTitle  ;
