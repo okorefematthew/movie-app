@@ -24,5 +24,3 @@ export const useFetchFilmography = (id: string) => {
 
 
 
-
-//https://api.imdbapi.dev/names/nm1025904/filmography
